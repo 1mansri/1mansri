@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" role="img">
 <title>Contributions per month and projects, May 2024 to December 2026</title>
-<desc>2,334 GitHub contributions, peaking at 376 in December 2026. Ongoing: Megalith since August 2024, Aithro since October 2025, Homedraft since October 2026. Finished: Neosophical Labs, May to July 2026; SpeakYield, July to November 2026; BlindSpot, October to November 2026.</desc>
+<desc>2,334 GitHub contributions, peaking at 376 in December 2026. Ongoing: Aithro since October 2025, Homedraft since October 2026. Finished: SpeakYield, July to November 2026; BlindSpot, October to November 2026; Neosophical Labs, May to July 2026; Megalith 2025 website, August 2024 to March 2025.</desc>
 <style>
 .ink{fill:#f0f6fc}.mute{fill:#9198a1}.acc{fill:#2fc9b9}.off{fill:#6e7681}.bg{fill:#0d1117}.rule{stroke:#262c36}.node{fill:#151b23;stroke:#262c36;stroke-width:1.5}.hot{stroke:#2fc9b9}.wire{fill:none;stroke:#6e7681;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.line{fill:none;stroke:#2fc9b9;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.ring{stroke:#0d1117}.link{stroke:#2fc9b9;stroke-opacity:.35;stroke-width:1.5}.b{font-weight:600}.c{text-anchor:middle}.e{text-anchor:end}
 .ln{stroke-dasharray:1.1 2;animation:d 2.2s ease-out backwards}.ar{animation:f 1.2s 1.2s ease-out backwards}.pu{transform-box:fill-box;transform-origin:center;animation:p 2.6s ease-out infinite}@keyframes d{from{stroke-dashoffset:1.1}to{stroke-dashoffset:0}}@keyframes f{from{opacity:0}}@keyframes p{0%{transform:scale(1);opacity:.5}70%,100%{transform:scale(2.8);opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.flow{display:none}}
@@ -17,27 +17,26 @@
 <text x="0" y="130" font-size="50" class="ink b">2,334</text>
 <text x="1" y="158" font-size="15" class="mute">contributions</text>
 <text x="1" y="179" font-size="15" class="mute">since May 2024</text>
-<text x="0" y="290" font-size="16" class="ink b">Megalith</text>
-<text x="0" y="310" class="mute">College fest website</text>
-<rect x="284.8" y="290" width="498.2" height="10" rx="5" class="acc"/>
+<text x="0" y="290" font-size="16" class="ink b">Aithro</text>
+<text x="0" y="310" class="mute">Study seat booking, co-founder</text>
+<rect x="526.2" y="290" width="256.8" height="10" rx="5" class="acc"/>
 <circle class="pu acc" cx="778" cy="295" r="5"/><circle class="bg" cx="778" cy="295" r="3"/>
-<text x="0" y="346" font-size="16" class="ink b">Aithro</text>
-<text x="0" y="366" class="mute">Study seat booking, co-founder</text>
-<rect x="526.2" y="346" width="256.8" height="10" rx="5" class="acc"/>
+<text x="0" y="346" font-size="16" class="ink b">Homedraft</text>
+<text x="0" y="366" class="mute">AI floor plans in 3D</text>
+<rect x="733.2" y="346" width="49.8" height="10" rx="5" class="acc"/>
 <circle class="pu acc" cx="778" cy="351" r="5"/><circle class="bg" cx="778" cy="351" r="3"/>
-<text x="0" y="402" font-size="16" class="ink b">Neosophical Labs</text>
-<text x="0" y="422" class="mute">Live multiplayer quiz</text>
-<rect x="647.0" y="402" width="49.8" height="10" rx="5" class="off"/>
-<text x="0" y="458" font-size="16" class="ink b">SpeakYield</text>
-<text x="0" y="478" class="mute">Crop prices by phone</text>
-<rect x="681.5" y="458" width="84.2" height="10" rx="5" class="off"/>
-<text x="0" y="514" font-size="16" class="ink b">Homedraft</text>
-<text x="0" y="534" class="mute">AI floor plans in 3D</text>
-<rect x="733.2" y="514" width="49.8" height="10" rx="5" class="acc"/>
-<circle class="pu acc" cx="778" cy="519" r="5"/><circle class="bg" cx="778" cy="519" r="3"/>
-<text x="0" y="570" font-size="16" class="ink b">BlindSpot</text>
-<text x="0" y="590" class="mute">Finds unseen crop fires</text>
-<rect x="733.2" y="570" width="32.5" height="10" rx="5" class="off"/>
+<text x="0" y="402" font-size="16" class="ink b">SpeakYield</text>
+<text x="0" y="422" class="mute">Crop prices by phone</text>
+<rect x="681.5" y="402" width="84.2" height="10" rx="5" class="off"/>
+<text x="0" y="458" font-size="16" class="ink b">BlindSpot</text>
+<text x="0" y="478" class="mute">Finds unseen crop fires</text>
+<rect x="733.2" y="458" width="32.5" height="10" rx="5" class="off"/>
+<text x="0" y="514" font-size="16" class="ink b">Neosophical Labs</text>
+<text x="0" y="534" class="mute">Live multiplayer quiz</text>
+<rect x="647.0" y="514" width="49.8" height="10" rx="5" class="off"/>
+<text x="0" y="570" font-size="16" class="ink b">Megalith 2025</text>
+<text x="0" y="590" class="mute">College fest website</text>
+<rect x="284.8" y="570" width="136.0" height="10" rx="5" class="off"/>
 <text x="232" y="632" class="mute">2024</text>
 <text x="378" y="632" class="mute">2025</text>
 <text x="585" y="632" class="mute">2026</text>
