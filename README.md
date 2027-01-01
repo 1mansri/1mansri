@@ -13,7 +13,7 @@ I study civil engineering at IIT Kharagpur and build software.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg">
-  <img src="./assets/timeline-light.svg" width="100%" alt="2,334 GitHub contributions since May 2024, peaking at 376 in December 2026. Ongoing projects: Megalith, Aithro and Homedraft. Finished: Neosophical Labs, SpeakYield and BlindSpot.">
+  <img src="./assets/timeline-light.svg" width="100%" alt="2,334 GitHub contributions since May 2024, peaking at 376 in December 2026. Ongoing projects: Aithro and Homedraft. Finished: SpeakYield, BlindSpot, Neosophical Labs and the Megalith 2025 website.">
 </picture>
 
 <br>
@@ -40,7 +40,7 @@ I study civil engineering at IIT Kharagpur and build software.
 
 <div align="center">
 
-[Aithro](https://aithro.in) &nbsp;&nbsp;&nbsp; [SpeakYield](https://speakyield-v2.vercel.app) &nbsp;&nbsp;&nbsp; [BlindSpot](https://github.com/ShubAce/BlindSpot) &nbsp;&nbsp;&nbsp; [Megalith](https://megalith.co.in) &nbsp;&nbsp;&nbsp; [LinkedIn](https://linkedin.com/in/durgesh-kumar-31b88a246) &nbsp;&nbsp;&nbsp; [Email](mailto:kumardurgesh.web@gmail.com)
+[Aithro](https://aithro.in) &nbsp;&nbsp;&nbsp; [SpeakYield](https://speakyield-v2.vercel.app) &nbsp;&nbsp;&nbsp; [BlindSpot](https://github.com/ShubAce/BlindSpot) &nbsp;&nbsp;&nbsp; [LinkedIn](https://linkedin.com/in/durgesh-kumar-31b88a246) &nbsp;&nbsp;&nbsp; [Email](mailto:kumardurgesh.web@gmail.com)
 
 </div>
 
