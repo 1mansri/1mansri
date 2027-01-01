@@ -1,108 +1,56 @@
-<div align="center">
+<img src="./assets/floor-plan.svg" width="100%" alt="A floor plan where every room is one of Durgesh Kumar's projects: 1 Library, Aithro. 2 Drafting room, Homedraft. 3 Observatory, BlindSpot. 4 Phone booth, SpeakYield. 5 Courtyard, Megalith. 6 Materials lab, Cradle. 7 Writing room, a Hindi novel. 8 Gift desk, Lifafa.">
 
-# 👋 Hi, I'm Durgesh Kumar
+# Hi, I'm Durgesh
 
-### Full-stack Developer | Cloud Enthusiast | AI Explorer
+I study civil engineering at IIT Kharagpur, and I build software. I started coding in May 2024. Since then I've co-founded a startup, joined another as its founding engineer intern, and built a phone line that tells farmers crop prices in Hindi.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+Scalable+Web+Applications;Exploring+AI+%26+Machine+Learning;Cloud+Architecture+Enthusiast;Always+Learning+New+Technologies)](https://git.io/typing-svg)
+The drawing above is my work as a house. Yellow dots mark the rooms I'm in now.
 
-![Profile Views](https://komarev.com/ghpvc/?username=1mansri&color=58a6ff&style=for-the-badge&label=Profile+Views)
-[![GitHub followers](https://img.shields.io/github/followers/1mansri?style=for-the-badge&color=58a6ff)](https://github.com/1mansri)
-[![GitHub User's stars](https://img.shields.io/github/stars/1mansri?style=for-the-badge&color=58a6ff)](https://github.com/1mansri)
+| | Room | Project | What happens there |
+|:-:|:--|:--|:--|
+| 1 | Library | [**Aithro**](https://aithro.in/products) | My startup. Students book study seats on Padhloo, and library owners run their spaces on Studoo. |
+| 2 | Drafting room | **Homedraft** | AI home design: plot details in, measured floor plans and a walkable 3D home out. |
+| 3 | Observatory | [**BlindSpot**](https://github.com/ShubAce/BlindSpot) | Finds crop fires in Punjab and Haryana that satellite alerts miss. |
+| 4 | Phone booth | [**SpeakYield**](https://github.com/1mansri/speakyield-v2) · [live](https://speakyield-v2.vercel.app) | Farmers in Bihar call and hear live mandi prices and buyer offers. No app, no typing, no reading. |
+| 5 | Courtyard | [**Megalith**](https://megalith.co.in) | The website of IIT Kharagpur's civil engineering fest. |
+| 6 | Materials lab | [**Cradle**](https://github.com/1mansri/CarbonKhata) | Calculates the carbon in a building's materials from Indian data, and shows its working. |
+| 7 | Writing room | *Aman Sri: Beyond the Love* | A novel I wrote in Hindi. |
+| 8 | Gift desk | [**Lifafa**](https://github.com/1mansri/lifafa) · [live](https://lifafa-sable.vercel.app) | A wedding gift register you speak to: "Sharma ji, Kanpur wale, gyarah sau ek." |
 
-</div>
+## Problems I liked solving
 
----
+- **Two students, one seat.** On Aithro, a Redis lock holds a seat for five minutes, and the booking checks the seat again before it saves.
+- **A voice agent that can't make up a price.** SpeakYield only says prices that came from a tool, and a transcript check flags any number without a source. It saves nothing until the farmer says yes.
+- **An AI that gets its numbers checked.** BlindSpot's Gemini agent has 11 tools, and every figure it writes is compared with what they returned. 873 of 874 matched.
+- **Plots that aren't rectangles.** Homedraft's plan engine takes plots with four unequal sides and makes the dimensions add up. The plot line in the drawing above is one.
+- **One message, every player at once.** I moved a live quiz from Django Channels to Centrifugo. Each broadcast is now one publish instead of one write per player, on a system meant for 1,000+ of them.
 
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+## Work you won't see on my profile
 
-### 🚀 About Me
+Much of my code is in private or team repositories:
 
-- 🔭 Building modern web apps with modern technologies
-- 📅 Coding since **May 2024**
+- **Homedraft**, founding engineer intern, since October 2026. Plan engine, APIs, and delivery by email and WhatsApp. TypeScript, Next.js, Fastify, PostgreSQL, AWS.
+- **Neosophical Labs**, full-stack intern, summer 2026. A multiplayer quiz with live leaderboards. Django, React, Redis, Celery, Centrifugo.
+- **Megalith**, web team since 2024. I built registration and payments for 2025, led four developers on the 2026 site, and now guide the 2027 team.
+- **BlindSpot**, in a team of three. I worked on the satellite data pipeline, the live map and the Gemini agent.
+- **A clinic management app**, 2025. Subscription billing with Razorpay, user roles and Docker.
 
+## Awards
 
-<br clear="right"/>
+- 2nd place, FORGE '26 Gen AI Hackathon, among teams from 89 colleges, for BlindSpot
+- Deep Tech award, IIT Kharagpur Platinum Jubilee Innovation Challenge 2026, for Aithro
+- Grand finale of Empresario 2026 and a SELF RISE grant, for see2see
+- Top 500 of 5,000+ teams, India Runs on Voice 2026, for Lifafa
 
----
+## Tools I reach for
 
-## 🛠️ Tech Stack
+**Web:** TypeScript, Next.js, React, Tailwind CSS, Node.js, Fastify, Django, FastAPI<br>
+**Data:** PostgreSQL, PostGIS, MongoDB, Redis, Drizzle, Prisma<br>
+**AI:** Gemini, Sarvam, function calling, RAG, voice agents<br>
+**Running it:** AWS, Docker, GitHub Actions, Inngest, Sentry, PostHog
 
-<details open>
-<summary><b>Frontend Development</b></summary>
-<br>
+## Say hello
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
-![Framer](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+[LinkedIn](https://linkedin.com/in/durgesh-kumar-31b88a246) · [Email](mailto:kumardurgesh.web@gmail.com) · [Aithro](https://aithro.in)
 
-</details>
-
-<details open>
-<summary><b>Backend Development</b></summary>
-<br>
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>Cloud & DevOps</b></summary>
-<br>
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>AI & Authentication</b></summary>
-<br>
-
-![Google Gemini](https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=google&logoColor=white)
-![NextAuth](https://img.shields.io/badge/NextAuth-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=json-web-tokens&logoColor=white)
-![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white)
-
-</details>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumardurgesh.web@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://dugresh.netlify.app)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/1mansri)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/durgesh-kumar-31b88a246)
-
-</div>
-
----
-
-<div align="center">
-
-
-### ✨ Show some ❤️ by starring some repositories!
-
-**Open to collaboration** · **Building scalable solutions** · **Always learning**
-
----
-
-<img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg" />
-
-</div>
+I also make songs and lyric videos for a YouTube channel, Let's Listen, which has passed 550K views. And if you're wondering about my username, look at the title in room 7.
