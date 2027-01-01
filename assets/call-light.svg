@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" role="img">
+<title>How a SpeakYield call works</title>
+<desc>The farmer speaks Hindi. Speech becomes text, an AI agent calls 7 tools for live mandi prices and buyer offers, and the answer is spoken back in Hindi. A transcript check flags any number that no tool returned.</desc>
+<style>
+.ink{fill:#1f2328}.mute{fill:#59636e}.acc{fill:#0b8f84}.off{fill:#8c959f}.bg{fill:#ffffff}.rule{stroke:#e4e8ec}.node{fill:#f6f8fa;stroke:#e4e8ec;stroke-width:1.5}.hot{stroke:#0b8f84}.wire{fill:none;stroke:#8c959f;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.line{fill:none;stroke:#0b8f84;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.ring{stroke:#ffffff}.link{stroke:#0b8f84;stroke-opacity:.35;stroke-width:1.5}.b{font-weight:600}.c{text-anchor:middle}.e{text-anchor:end}
+.flow{offset-path:path('M64 108H388V250H412V108H736')}.flow{animation:go 5s linear infinite}@keyframes go{from{offset-distance:0%}to{offset-distance:100%}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.flow{display:none}}
+</style>
+<text x="0" y="20" font-size="18" class="ink b">One call to SpeakYield</text>
+<path class="wire" d="M134 108H161M162 108m-6 -4l6 4l-6 4M302 108H329M330 108m-6 -4l6 4l-6 4M470 108H497M498 108m-6 -4l6 4l-6 4M638 108H665M666 108m-6 -4l6 4l-6 4M388 151V219M388 220m-4 -6l4 6l4 -6M412 151V219M412 150m-4 6l4 -6l4 6M568 151V219M568 220m-4 -6l4 6l4 -6"/>
+<circle class="flow acc" r="4" style="animation-delay:0s"/>
+<circle class="flow acc" r="4" style="animation-delay:-2.5s"/>
+<rect x="0.75" y="72.75" width="126.5" height="70.5" rx="14" class="node"/>
+<text x="64" y="104" font-size="15" class="ink b c">Farmer calls</text>
+<text x="64" y="124" font-size="13" class="mute c">no app needed</text>
+<rect x="168.75" y="72.75" width="126.5" height="70.5" rx="14" class="node"/>
+<text x="232" y="104" font-size="15" class="ink b c">Speech to text</text>
+<text x="232" y="124" font-size="13" class="mute c">Hindi</text>
+<rect x="336.75" y="72.75" width="126.5" height="70.5" rx="14" class="node hot"/>
+<text x="400" y="104" font-size="15" class="ink b c">AI agent</text>
+<text x="400" y="124" font-size="13" class="mute c">picks a tool</text>
+<rect x="504.75" y="72.75" width="126.5" height="70.5" rx="14" class="node"/>
+<text x="568" y="104" font-size="15" class="ink b c">Text to speech</text>
+<text x="568" y="124" font-size="13" class="mute c">Hindi</text>
+<rect x="672.75" y="72.75" width="126.5" height="70.5" rx="14" class="node"/>
+<text x="736" y="104" font-size="15" class="ink b c">Farmer hears</text>
+<text x="736" y="124" font-size="13" class="mute c">a live price</text>
+<rect x="302.75" y="226.75" width="156.5" height="70.5" rx="14" class="node"/>
+<text x="381" y="258" font-size="15" class="ink b c">7 tools</text>
+<text x="381" y="278" font-size="13" class="mute c">prices, buyer offers</text>
+<rect x="500.75" y="226.75" width="298.5" height="70.5" rx="14" class="node"/>
+<text x="650" y="258" font-size="15" class="ink b c">Transcript check</text>
+<text x="650" y="278" font-size="13" class="mute c">flags any number no tool returned</text>
+</svg>
